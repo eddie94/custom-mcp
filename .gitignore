@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Generated parking datasets (large, reproducible from generate_data.py)
+gt_data/
+inference_results/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+.DS_Store

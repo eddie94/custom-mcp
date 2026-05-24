@@ -167,7 +167,8 @@ list_available_versions를 사용해서 어떤 버전이 있는지 보여줘
 
 ```
 custom-mcp/
-├── mcp_server_enhanced.py  # 향상된 MCP 서버
+├── mcp_server.py           # MCP 서버
+├── parking_eval.py          # 평가 공통 로직 (mcp_server, evaluate가 공유)
 ├── generate_data.py         # 데이터 생성 스크립트
 ├── evaluate.py              # 독립 실행 평가 스크립트
 ├── gt_data/
@@ -195,7 +196,7 @@ MCP 클라이언트 설정 파일에 추가:
   "mcpServers": {
     "parking-evaluation": {
       "command": "python",
-      "args": ["/home/tencho/custom-mcp/mcp_server_enhanced.py"]
+      "args": ["/absolute/path/to/custom-mcp/mcp_server.py"]
     }
   }
 }
@@ -212,7 +213,7 @@ python evaluate.py
 ### MCP 서버 테스트
 ```bash
 # MCP 서버 실행 (디버그 모드)
-python mcp_server_enhanced.py
+python mcp_server.py
 ```
 
 ## 📈 평가 지표 설명
