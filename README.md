@@ -38,7 +38,7 @@ $env:APPDATA\Code\User\globalStorage\saoudrizwan.claude-dev\settings\cline_mcp_s
   "mcpServers": {
     "parking-evaluation": {
       "command": "python",
-      "args": ["/home/tencho/custom-mcp/mcp_server.py"]
+      "args": ["/absolute/path/to/custom-mcp/mcp_server.py"]
     }
   }
 }

@@ -8,9 +8,8 @@ MCP 서버 기능 테스트 스크립트
 import os
 import sys
 
-# mcp_server_enhanced.py에서 함수 import
 sys.path.insert(0, os.path.dirname(__file__))
-from mcp_server_enhanced import (
+from parking_eval import (
     evaluate_dataset,
     get_available_dates,
     get_available_versions,
